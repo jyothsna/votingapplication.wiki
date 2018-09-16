@@ -1,4 +1,4 @@
-## Assumptions
+
 1)	No authentication implemented for calling the APIs
 2)	No authorization implemented to isolate admin API , Voting API
 3)	Once a Judge submits his vote, not allowed to change/delete even if voting period hasn’t ended.
