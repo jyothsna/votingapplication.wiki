@@ -1,4 +1,4 @@
-# Best Movie Voting Distributing Application for a shared list of nominated Movies
+## Best Movie Voting Distributing Application for a shared list of nominated Movies
 ## Features Overview
 There are 2 categories of APIs supported
 APIs for Admin functionality – Used by Voting Application Admins
