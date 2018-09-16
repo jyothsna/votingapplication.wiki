@@ -1,8 +1,9 @@
 ## Best Movie Voting Distributed Application for a shared list of nominated Movies
 ## Features Overview
 There are 2 categories of APIs supported
-APIs for Admin functionality – Used by Voting Application Admins
-APIs for Voting functionality – Used by Judges
+
+* APIs for Admin functionality – Used by Voting Application Admins
+* APIs for Voting functionality – Used by Judges
 
 ## Admin API has the following APIs 
 (refer API section: https://github.com/jyothsna/votingapplication/wiki/API )
