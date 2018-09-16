@@ -7,12 +7,12 @@ There are 2 categories of APIs supported
 
 ## Admin API has the following APIs 
 (refer API section: https://github.com/jyothsna/votingapplication/wiki/API )
-1)	Restart Voting to extend the Voting period
-2)	Add movies to nominated movies list
+1)	Start Voting process
+2)	Add movies to nominated movies list 
 3)	Add judges for voting for Best Movie
 4)	Get List of Judges
 5)	Clear Movies and Judges
-6)	Start Voting period(resets all votes for all movies)
+6)	Restart Voting to extend the Voting period
 
 ## Voting API has the following APIs
 1)	Get List of Nominated Movies
