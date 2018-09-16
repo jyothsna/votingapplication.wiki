@@ -4,7 +4,8 @@ There are 2 categories of APIs supported
 APIs for Admin functionality – Used by Voting Application Admins
 APIs for Voting functionality – Used by Judges
 
-Admin API has the following APIs (refer API section )
+## Admin API has the following APIs 
+(refer API section: https://github.com/jyothsna/votingapplication/wiki/API )
 1)	Restart Voting to extend the Voting period
 2)	Add movies to nominated movies list
 3)	Add judges for voting for Best Movie
@@ -12,12 +13,12 @@ Admin API has the following APIs (refer API section )
 5)	Clear Movies and Judges
 6)	Start Voting period(resets all votes for all movies)
 
-Voting API has the following APIs
+## Voting API has the following APIs
 1)	Get List of Nominated Movies
 2)	Submit Best Movie Vote
 3)	Get Best voted Movie
 
-Assumptions
+## Assumptions
 1)	No authentication implemented for calling the APIs
 2)	No authorization implemented to isolate admin API , Voting API
 3)	Once a Judge submits his vote, not allowed to change/delete even if voting period hasn’t ended.
@@ -28,7 +29,7 @@ Assumptions
 8)      Voting period is set for 20 seconds by default.
 9)      Voting extension is allowed in minutes.
 
-Test Plan
+## Test Plan
 
 Positive Test Cases
 1)	Judges should be able to retrieve List of Nominated Movies
