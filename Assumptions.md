@@ -7,3 +7,4 @@
  7)  Best Voted Movie is not revealed until voting has started and then finished.
  8)  Voting period is set for 20 seconds by default.
  9)  Voting extension is allowed in minutes.
+10) Scalability is not considered.
