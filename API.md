@@ -33,6 +33,6 @@
 
 `curl -i -XPOST -H "Content-Type: application/json" -H "Accept: application/json"  http://ec2-34-210-156-162.us-west-2.compute.amazonaws.com:8080/restartVoting/
 
-### 9. Judge to submit vote for an nominated movie
+### 9. Judge to submit vote for a nominated movie
 
 `curl -i -XPOST -H "Content-Type: application/json" -H "Accept: application/json" -d"{\"movieTitle\":\"movie1\", \"judge\":\"judge1\"}"  http://ec2-34-210-156-162.us-west-2.compute.amazonaws.com:8080/vote`
