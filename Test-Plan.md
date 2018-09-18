@@ -1,3 +1,4 @@
+UPdated Test PLan available at [Integration Testing Plan](https://github.com/jyothsna/votingapplication/blob/master/Integration%20Test%20Plan%20Voting%20APP.doc)
 ## Test Cases
 
 Positive Test Cases
